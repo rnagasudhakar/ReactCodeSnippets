@@ -1,0 +1,39 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.squareContainer {
+  padding: 16px;
+  margin-top: 5vh;
+  width: 500px;
+  height: 500px;
+  border: 1px solid black;
+}
+
+.square {
+  width: calc(33.33% - 20px);
+  aspect-ratio: 1;
+  margin-right: 10px;
+  margin-left: 10px;
+  border: 1px solid black;
+  margin-bottom: 20px;
+}
+
+.rowContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+
+.columnContainer {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+}

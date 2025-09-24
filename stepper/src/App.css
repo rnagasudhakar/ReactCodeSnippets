@@ -1,0 +1,85 @@
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 5vh;
+  font-size: 24px;
+  color: black;
+  font-weight: 500;
+  letter-spacing: 0.3;
+}
+
+.lineWithCircleContainer {
+  display: flex;
+  flex-direction: row;
+  width: calc(100%-100px);
+  margin-top: 5vh;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.lineWithCircle {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+}
+
+.line {
+  padding-top: 6px;
+  background-color: grey;
+  width: 100%;
+  transition: 2s ease;
+}
+
+.circle {
+  border-radius: 50%;
+  display: flex;
+  width: 36px;
+  height: 36px;
+  background-color: grey;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.contentInfo {
+  position: absolute;
+  font-size: 18px;
+  color: black;
+  transform: translateX(-25%);
+}
+
+.shippingAddress {
+  margin-top: 5vh;
+  font-size: 22px;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 0.3;
+}
+
+.buttonContainer {
+  margin-top: 5vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  padding: 12px;
+  font-size: 22px;
+  color: black;
+}

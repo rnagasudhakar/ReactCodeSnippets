@@ -1,0 +1,61 @@
+.navBarContainer {
+  display: flex;
+  height: 8vh;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.navBarLinks {
+  display: flex;
+  gap: 20px;
+  flex: 4;
+}
+
+.navBarContainer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.navBarToggle {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.page {
+  height: 92vh;
+}
+:root {
+  --bg-color-dark: "grey";
+  --bg-colr-light: "white";
+}
+
+body {
+  font-size: 16px;
+  margin: 16px;
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--bg-color);
+}
+
+.toggleContainer {
+  display: flex;
+  position: relative;
+  width: 50px;
+  height: 25px;
+  border-radius: 25px;
+  background-color: lightblue;
+  cursor: pointer;
+}
+
+.toggleInnerCircle {
+  display: flex;
+  padding: 10px;
+  position: absolute;
+  background-color: blue;
+  left: 0;
+  transform: translateY(12%) translateX(16%);
+  border-radius: 50%;
+  transition: ease-in 3s;
+}

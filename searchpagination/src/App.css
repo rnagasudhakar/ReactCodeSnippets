@@ -1,0 +1,44 @@
+.appContainer {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  flex-direction: column;
+}
+
+h2 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.inputcontainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+input {
+  width: 300px;
+  height: 30px;
+  font-size: 22px;
+  color: black;
+  letter-spacing: 0.3;
+}
+
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+  margin-top: 5vh;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  padding: 12px;
+  color: black;
+  letter-spacing: 0.3;
+}
