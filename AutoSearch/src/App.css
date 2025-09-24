@@ -1,0 +1,12 @@
+.AppContainer {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

@@ -1,0 +1,34 @@
+.animateBarContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+
+.boxContainer {
+  width: 500px;
+  border: solid black 1px;
+  height: 30px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.progressBar {
+  position: absolute;
+  top: 0;
+  width: 500px;
+  background-color: red;
+  height: 30px;
+  transition: width 3s ease-in;
+}
+
+button {
+  all: unset;
+  border: 1px solid green;
+  margin-top: 24px;
+  padding: 12px;
+  font-size: medium;
+  cursor: pointer;
+}

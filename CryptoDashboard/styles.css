@@ -1,0 +1,65 @@
+.app {
+  width: 100vw;
+  height: 100vw;
+}
+
+h1 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  letter-spacing: 0.5px;
+}
+
+#itemContainer {
+  justify-content: center;
+  width: 100%;
+  display: flex;
+}
+
+#item {
+  display: flex;
+  min-width: 500px;
+  height: 100px;
+  flex-direction: "row";
+  padding: 12px;
+  box-shadow: 6px 6px 6px 6px rgba(0, 0, 0, 0.2);
+}
+
+#itemData {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: "row";
+}
+
+#itemContent {
+  font-size: 24px;
+  color: black;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+#itemsContainer {
+  flex: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#percentage {
+  color: red;
+  font-size: 24px;
+  font-size: medium;
+}
+
+#lightContent {
+  font-size: 18px;
+}

@@ -1,0 +1,40 @@
+.appContainer {
+  width: 100vw;
+  height: 100vh;
+}
+
+h1 {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.nestedCheckBoxContainer {
+  margin-top: 10vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.checkBoxParentContainer {
+  margin-left: 20px;
+}
+
+span {
+  color: black;
+  font-size: 24px;
+  font-weight: 600px;
+}
+
+input {
+  padding: 4px;
+  height: 16px;
+  width: 16px;
+  margin-right: 8px;
+}
+
+.checkBoxContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}

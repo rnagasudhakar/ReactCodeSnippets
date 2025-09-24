@@ -1,0 +1,48 @@
+.appContainer {
+  max-width: 100vw;
+  max-height: 100vh;
+  width: 100%;
+}
+
+h1 {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.selectableGridContainer {
+  margin-top: 20vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.rowContainer {
+  border: 1px solid black;
+  width: 615px;
+  height: 30px;
+  position: relative;
+}
+
+.columnParentContainer {
+  position: absolute;
+  left: 0;
+  display: flex;
+  flex-direction: row;
+}
+
+.columnContainer {
+  border-right: solid 1px black;
+  height: 30px;
+  width: 40px;
+}
+
+span {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}

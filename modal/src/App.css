@@ -1,0 +1,51 @@
+.container {
+  height: 100dvh;
+  overflow: hidden;
+  position: relative;
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+}
+
+.modalConatiner {
+  max-width: 500px;
+  height: auto;
+  overflow: visible;
+  position: fixed;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* use transition property for animations for modals */
+}
+
+.contentContainer {
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: aqua;
+  padding: 12px;
+}
+
+.closeButton {
+  position: absolute;
+  right: -12px;
+  top: -14px;
+  font-size: 18px;
+}
+
+.backdrop {
+  position: fixed;
+  height: 100dvh;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 500;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
